@@ -1,6 +1,6 @@
 # Mods (sorted by downloads!)
-com.swordiforge.MV=265
+com.swordiforge.MV=267
 net.kiwi.cli=203
-net.kiwi.3d=96
-redbat.mods.xpera=72
+net.kiwi.3d=98
+redbat.mods.xpera=73
 in.aevora.gesty=67
