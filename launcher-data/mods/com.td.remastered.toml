@@ -1,0 +1,14 @@
+id="com.td.remastered"
+name="SwRemastered"
+author="Training Dummy"
+version="beta1.0"
+description="A mod that remasters most if not every Swordigo scene."
+longDescription="""
+**Swordigo Remastered** revamps and brings liveliness to a lot of the scenes in Swordigo. From lively towns to the darkest forests, Swordigo Remastered covers them all.
+
+[img:https://cdn.discordapp.com/attachments/1488473921220120679/1508715576489545809/Screenshot_20260524-133923_Mason_12.jpg]
+[img:https://cdn.discordapp.com/attachments/1488473921220120679/1513891793954013324/Screenshot_20260609-193340_Mason_12.jpg]
+"""
+
+iconUrl = "https://raw.githubusercontent.com/lw-kizii/_/main/launcher-data/icons/remastered.png"
+downloadUrl = "https://github.com/lw-kizii/_/releases/download/mods/remastered.zip"
