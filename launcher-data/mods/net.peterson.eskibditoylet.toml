@@ -1,0 +1,21 @@
+id = "net.peterson.eskibditoylet"
+name = "Robdigo"
+version = "1.6.7"
+description = "Robdigo: Revenge of the RCC"
+longDescription = """
+## Mod Info
+a swordigo brainrot mod with harder enemies, you may incounter some with special abilities 
+
+## New features 
+- button abilities
+- new mini bosses 
+- Senjai buff
+
+[img:https://cdn.discordapp.com/attachments/1553016747227881572/1586858597889872087/icon.png?ex=6b32d4bc&is=6b31833c&hm=ff912c4b5e0330f2791310d29355d6b4a4bca998589c11c0dfcd7425549b9185&]
+
+I had alot of fun making this mod
+damn is 
+-peterson
+"""
+downloadUrl = "https://github.com/lw-kizii/_/releases/download/mods/robdigo.zip"
+iconUrl = "https://raw.githubusercontent.com/lw-kizii/_/main/launcher-data/icons/robdigo.png"
